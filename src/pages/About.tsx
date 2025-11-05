@@ -51,7 +51,7 @@ const About = () => {
               About Us
             </h1>
             <p className="text-xl max-w-2xl mx-auto opacity-90">
-              Serving families with compassion for over 30 years
+              Serving families with compassion for over 8 years
             </p>
           </div>
         </section>
@@ -66,7 +66,7 @@ const About = () => {
                 </h2>
                 <div className="space-y-4 text-foreground/80 leading-relaxed">
                   <p>
-                    Founded in 1990, Home Land Funeral Management was built on a foundation 
+                    Founded in 2018, Home Land Funeral Management was built on a foundation 
                     of compassion and dedication to serving families.
                   </p>
                   <p>

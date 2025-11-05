@@ -108,11 +108,11 @@ const Navigation = () => {
               <div className="px-4 py-3 border-t border-border mt-2">
                 <p className="text-xs text-muted-foreground mb-1">24/7 Support</p>
                 <a
-                  href="tel:+256781191263"
+                  href="tel:+256784202965"
                   className="text-sm font-semibold text-primary hover:text-primary-light flex items-center gap-2"
                 >
                   <Phone className="h-4 w-4" />
-                  +256 781 191263
+                  +256 784 202 965
                 </a>
               </div>
             </div>
