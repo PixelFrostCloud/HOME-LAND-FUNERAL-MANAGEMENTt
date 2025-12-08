@@ -6,7 +6,6 @@ import gardenImage from "@/assets/memorial-garden.jpg";
 import casketImage from "@/assets/casket-flowers.jpg";
 import candlesImage from "@/assets/memorial-candles.jpg";
 import urnImage from "@/assets/cremation-urn.jpg";
-import directorImage from "@/assets/funeral-director.jpg";
 import sunsetImage from "@/assets/cemetery-sunset.jpg";
 import receptionImage from "@/assets/reception-room.jpg";
 import flowersImage from "@/assets/memorial-flowers.jpg";
@@ -23,8 +22,7 @@ const Gallery = () => {
     { src: candlesImage, alt: "Memorial Candles", title: "Memorial Tributes" },
     { src: flowersImage, alt: "Floral Arrangements", title: "Floral Tributes" },
     { src: doveImage, alt: "Peace Dove", title: "Symbol of Peace" },
-    { src: sunsetImage, alt: "Cemetery at Sunset", title: "Final Resting Place" },
-    { src: directorImage, alt: "Funeral Director", title: "Our Team" },
+    { src: sunsetImage, alt: "Cemetery at Sunset", title: "Final Resting Place" }
   ];
 
   return (

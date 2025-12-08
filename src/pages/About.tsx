@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Heart, Award, Users, Shield } from "lucide-react";
 import directorImage from "@/assets/funeral-director.jpg";
 import receptionImage from "@/assets/reception-room.jpg";
+import team from "@/assets/team.jpg";
 import gardenImage from "@/assets/memorial-garden.jpg";
 
 const About = () => {
@@ -81,7 +82,7 @@ const About = () => {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <img 
-                  src={directorImage} 
+                  src={team} 
                   alt="Our Team" 
                   className="w-full h-64 object-cover rounded-lg shadow-lg"
                 />
@@ -133,7 +134,7 @@ const About = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto items-center">
               <div className="relative h-96 rounded-lg overflow-hidden shadow-xl">
                 <img 
-                  src={directorImage}
+                  src={team}
                   alt="Our Professional Team" 
                   className="w-full h-full object-cover"
                 />
